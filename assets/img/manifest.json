@@ -1,0 +1,133 @@
+{
+  "fasad-noch": [
+    {
+      "w": 400,
+      "h": 300,
+      "name": "fasad-noch-400-e0910b.webp"
+    },
+    {
+      "w": 800,
+      "h": 600,
+      "name": "fasad-noch-800-0c48bc.webp"
+    },
+    {
+      "w": 960,
+      "h": 720,
+      "name": "fasad-noch-960-ea8472.webp"
+    }
+  ],
+  "fasad-den": [
+    {
+      "w": 400,
+      "h": 301,
+      "name": "fasad-den-400-e4e5ac.webp"
+    },
+    {
+      "w": 800,
+      "h": 603,
+      "name": "fasad-den-800-9dc1df.webp"
+    },
+    {
+      "w": 956,
+      "h": 720,
+      "name": "fasad-den-956-b733ea.webp"
+    }
+  ],
+  "razval-zona": [
+    {
+      "w": 400,
+      "h": 711,
+      "name": "razval-zona-400-b9640b.webp"
+    },
+    {
+      "w": 800,
+      "h": 1422,
+      "name": "razval-zona-800-d3e748.webp"
+    },
+    {
+      "w": 1080,
+      "h": 1920,
+      "name": "razval-zona-1080-5de6eb.webp"
+    }
+  ],
+  "kolesa-snyaty": [
+    {
+      "w": 400,
+      "h": 533,
+      "name": "kolesa-snyaty-400-ffae1f.webp"
+    },
+    {
+      "w": 800,
+      "h": 1067,
+      "name": "kolesa-snyaty-800-ce960a.webp"
+    },
+    {
+      "w": 1440,
+      "h": 1920,
+      "name": "kolesa-snyaty-1440-a23397.webp"
+    }
+  ],
+  "konditsioner": [
+    {
+      "w": 400,
+      "h": 711,
+      "name": "konditsioner-400-1f6bb8.webp"
+    },
+    {
+      "w": 800,
+      "h": 1422,
+      "name": "konditsioner-800-d0769c.webp"
+    },
+    {
+      "w": 1080,
+      "h": 1920,
+      "name": "konditsioner-1080-e3dbb0.webp"
+    }
+  ],
+  "remont-boksa": [
+    {
+      "w": 400,
+      "h": 711,
+      "name": "remont-boksa-400-7a137d.webp"
+    },
+    {
+      "w": 800,
+      "h": 1422,
+      "name": "remont-boksa-800-850b0d.webp"
+    },
+    {
+      "w": 1080,
+      "h": 1920,
+      "name": "remont-boksa-1080-5ff32c.webp"
+    }
+  ],
+  "avto-posle": [
+    {
+      "w": 400,
+      "h": 533,
+      "name": "avto-posle-400-bd44e9.webp"
+    },
+    {
+      "w": 800,
+      "h": 1067,
+      "name": "avto-posle-800-bf930e.webp"
+    },
+    {
+      "w": 810,
+      "h": 1080,
+      "name": "avto-posle-810-f58cc5.webp"
+    }
+  ],
+  "map": [
+    {
+      "w": 800,
+      "h": 500,
+      "name": "map-800-9febc0.webp"
+    },
+    {
+      "w": 1200,
+      "h": 750,
+      "name": "map-1200-7f99b1.webp"
+    }
+  ]
+}
